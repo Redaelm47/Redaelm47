@@ -6,7 +6,7 @@ Applied maths and machine learning student in France, getting into **biocomputin
 
 - **Research:** uncertainty quantification for computer vision (conformal prediction, 13,000 PyTorch experiments), neural network watermarking ([repo](https://github.com/Redaelm47/neural-network-watermarking))
 - **Computer vision:** real-time ship detection with YOLO on a Raspberry Pi, for an autonomous boat
-- **AI products:** [AdistributionSystem](https://github.com/Redaelm47/adistribution-system), Meta AI hackathon, top 15% of 20,000 · Syllia, an LLM assistant for speech therapists
+- **AI products:** [AdistributionSystem](https://github.com/Redaelm47/adistribution-system), Meta AI hackathon, top 5% of 20,000 · Syllia, an LLM assistant for speech therapists
 - **AI tooling:** LLM agents, Claude Code skills ([presentation skills](https://github.com/Redaelm47/claude-presentation-skills))
 - **GTM engineering:** websites and automated outreach for small businesses
 

@@ -1,19 +1,21 @@
 # Hey, I'm Reda 👋
 
-Applied maths and machine learning student in France, getting into **biocomputing**. Looking for an **AI / ML internship** from March 2027.
+Machine learning engineering student at IMT Atlantique, getting into **biocomputing**. Looking for an **ML engineering internship** from March 2027.
 
 ### <img src="https://api.iconify.design/lucide/terminal.svg?color=%23888888&height=20" height="20" align="center" /> What I do
 
-- **Research:** uncertainty quantification for computer vision (conformal prediction, 13,000 PyTorch experiments), neural network watermarking ([repo](https://github.com/Redaelm47/neural-network-watermarking))
-- **Computer vision:** real-time ship detection with YOLO on a Raspberry Pi, for an autonomous boat
-- **AI products:** [AdistributionSystem](https://github.com/Redaelm47/adistribution-system), Meta AI hackathon, top 5% of 20,000 · Syllia, an LLM assistant for speech therapists
-- **AI tooling:** LLM agents, Claude Code skills ([presentation skills](https://github.com/Redaelm47/claude-presentation-skills))
-- **GTM engineering:** websites and automated outreach for small businesses
+- **Reinforcement learning:** an RL agent that beats top players at a competitive strategy game (imitation learning, PPO self-play)
+- **LLMs:** LoRA fine-tuning of Qwen3, a theorem-proving agent checked by Lean, Claude Code skills ([presentation skills](https://github.com/Redaelm47/claude-presentation-skills))
+- **Computer vision:** the on-board AI of an autonomous maritime surveillance drone ([repo](https://github.com/Redaelm47/sea-recon-drone))
+- **Research:** conformal prediction for computer vision, neural network watermarking ([repo](https://github.com/Redaelm47/neural-network-watermarking))
+- **AI products:** [AdistributionSystem](https://github.com/Redaelm47/adistribution-system), Meta AI hackathon, top 5% of 20,000
+- **GTM engineering:** an AI-powered lead generation system for my own business
 
 ### <img src="https://api.iconify.design/lucide/layers.svg?color=%23888888&height=20" height="20" align="center" /> Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
